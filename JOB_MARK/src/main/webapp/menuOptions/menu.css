@@ -1,0 +1,111 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background: #f6f8fb;
+    }
+
+    .navbar {
+        width: 100%;
+		height: 80px;
+        padding: 16px 40px;
+        background: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+	.menu {
+	    list-style: none;
+	    display: flex;
+	    gap: 25px;
+	}
+
+	.menu li a {
+	    text-decoration: none;
+	    font-size: 15px;
+	    font-weight: 500;
+	    color: #1f3c88;
+	    padding: 6px 8px;
+	    transition: 0.3s;
+	}
+
+	.menu li a:hover {
+	    color: #2bb3b1;
+	    border-bottom: 2px solid #2bb3b1;
+	}
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 250px;
+        height: auto;
+    }
+
+    .logo span {
+        font-size: 22px;
+        font-weight: 700;
+        color: #1f3c88;
+    }
+
+    .nav-buttons form {
+        display: inline;
+    }
+
+    .btn {
+        border: none;
+        padding: 10px 22px;
+        border-radius: 22px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+	.job-search {
+	    margin-top: 25px;
+		
+	}
+
+	.search-btn {
+	    text-decoration: none;
+		margin-left: 710px;
+	    padding: 14px 30px;
+	    background: #2bb3b1;
+	    color: #ffffff;
+	    font-size: 15px;
+	    font-weight: 600;
+	    border-radius: 30px;
+	    transition: 0.3s;
+	}
+
+	.search-btn:hover {
+	    background: #1f3c88;
+	}
+
+    .login-btn {
+        background: transparent;
+        color: #1f3c88;
+        border: 2px solid #1f3c88;
+    }
+
+    .login-btn:hover {
+        background: #1f3c88;
+        color: #fff;
+    }
+
+    .create-btn {
+        background: #1f3c88;
+        color: #fff;
+        margin-left: 12px;
+    }
+
+    .create-btn:hover {
+        background: #162e66;
+    }
